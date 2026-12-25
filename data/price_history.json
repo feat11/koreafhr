@@ -1,10 +1,10 @@
 {
   "grand hyatt seoul": {
-    "price": 226,
+    "price": 233,
     "name": "Grand Hyatt Seoul",
-    "earliest": "2027-04-19",
+    "earliest": "2027-03-23",
     "all_time_low": 137,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
@@ -13,25 +13,25 @@
     "name": "The Shilla Seoul",
     "earliest": "2027-01-13",
     "all_time_low": 256,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
   "fairmont ambassador seoul": {
-    "price": 444,
+    "price": 428,
     "name": "Fairmont Ambassador Seoul",
-    "earliest": "2027-09-13",
+    "earliest": "2027-03-11",
     "all_time_low": 242,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
   "signiel seoul": {
-    "price": 317,
+    "price": 312,
     "name": "SIGNIEL SEOUL",
-    "earliest": "2027-02-23",
+    "earliest": "2027-03-02",
     "all_time_low": 256,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
@@ -40,16 +40,16 @@
     "name": "Conrad Seoul",
     "earliest": "2027-01-17",
     "all_time_low": 280,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
   "grand intercontinental seoul parnas": {
-    "price": 267,
+    "price": 268,
     "name": "Grand InterContinental Seoul Parnas",
     "earliest": "2027-01-26",
     "all_time_low": 256,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
@@ -58,16 +58,16 @@
     "name": "Park Hyatt Seoul",
     "earliest": "2027-01-05",
     "all_time_low": 281,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
   "four seasons hotel seoul": {
-    "price": 520,
+    "price": 507,
     "name": "Four Seasons Hotel Seoul",
     "earliest": "2027-02-10",
     "all_time_low": 100,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
@@ -76,34 +76,34 @@
     "name": "Paradise Hotel Busan",
     "earliest": "2027-01-07",
     "all_time_low": 153,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
   "signiel busan": {
-    "price": 208,
+    "price": 209,
     "name": "SIGNIEL BUSAN",
     "earliest": "2027-01-11",
     "all_time_low": 194,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
   "jw marriott jeju resort spa": {
-    "price": 817,
+    "price": 821,
     "name": "JW Marriott Jeju Resort & Spa",
-    "earliest": "2027-01-19",
+    "earliest": "2027-01-03",
     "all_time_low": 607,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   },
   "grand intercontinental seoul parnas by ihg": {
-    "price": 267,
+    "price": 268,
     "name": "Grand InterContinental Seoul Parnas by IHG",
     "earliest": "2027-01-26",
     "all_time_low": 267,
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "credit": 100,
     "credit_inferred": true
   }
